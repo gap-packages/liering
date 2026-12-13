@@ -1,20 +1,3 @@
-<?xml version="1.0" encoding="utf-8"?>
-
-
-<!DOCTYPE Book SYSTEM "gapdoc.dtd"
-[<!ENTITY LieRing "<Package>LieRing</Package>">] >
-
-
-
-
-<Book Name="LieRing">
-
-<#Include SYSTEM "title.xml">
-
-<TableOfContents/>
-
-<Body>
-
 <Chapter> <Heading>Introduction</Heading>
 
 <Section> <Heading>Preliminaries</Heading>
@@ -666,13 +649,3 @@ true
 </Section>
 
 </Chapter>
-
-</Body>
-
-<Bibliography Databases="liering" />
-
-<TheIndex/>
-
-
-</Book>
-

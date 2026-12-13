@@ -7,5 +7,12 @@ if fail = LoadPackage("AutoDoc", ">= 2016.01.21") then
     Error("AutoDoc 2016.01.21 or newer is required");
 fi;
 
-AutoDoc(rec( scaffold := rec( MainPage := false ),
-             gapdoc := rec( main := "manual.xml" )));
+AutoDoc(rec(
+    scaffold := rec(
+        includes := [ "chapters.xml" ],
+        bib := "liering",
+        entities := rec(
+            LieRing := "<Package>LieRing</Package>",
+        ),
+    ),
+));
